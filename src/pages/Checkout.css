@@ -1,0 +1,106 @@
+.checkout-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  color: white;
+}
+
+.checkout-left {
+  width: 60%;
+}
+
+.checkout-right {
+  width: 35%;
+}
+
+.checkout-title {
+  margin-bottom: 20px;
+}
+
+.checkout-card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.method-card {
+  background: black;
+  border: 1px solid #333;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.method-card:hover {
+  border-color: red;
+}
+
+.method-card img {
+  width: 60px;
+  height: 45px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: black;
+  color: white;
+}
+
+.btn-red {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: red;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.summary-card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.ussd-screen {
+  background: black;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px dashed red;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.wave-box {
+  background: #0033ff;
+  padding: 15px;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.timer {
+  margin-top: 8px;
+  color: orange;
+}
+
+.success-box {
+  text-align: center;
+}

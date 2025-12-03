@@ -1,0 +1,184 @@
+/* ---------------------------------------
+   PAGE LAYOUT
+---------------------------------------- */
+
+.product-page {
+  padding: 2rem;
+  color: white;
+  background-color: #000;
+  min-height: 100vh;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  background: #8B0000;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.back-btn:hover {
+  background: #ff4d4d;
+}
+
+
+/* ---------------------------------------
+   PRODUCT MAIN CONTAINER
+---------------------------------------- */
+
+.product-container {
+  display: flex;
+  gap: 2rem;
+  background-color: #111;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+
+/* IMAGE */
+.product-image-box {
+  width: 380px;
+}
+
+.product-big-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+/* ---------------------------------------
+   PRODUCT DETAILS
+---------------------------------------- */
+
+.product-details {
+  flex: 1;
+}
+
+.product-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.product-brand {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.product-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ff4d4d;
+  margin-bottom: 1rem;
+}
+
+
+/* ADD TO CART BUTTON */
+.add-cart-btn {
+  background: #ff4d4d;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  transition: 0.3s;
+}
+
+.add-cart-btn:hover {
+  background: #ff1a1a;
+}
+
+
+/* DESCRIPTION BOX */
+.description-box {
+  background: #222;
+  border: 1px solid #444;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.description-box h3 {
+  margin-top: 0;
+  color: #ff4d4d;
+}
+
+.description-box p {
+  color: #ccc;
+}
+
+
+/* ---------------------------------------
+   RECOMMENDATION SECTION
+---------------------------------------- */
+
+.reco-title {
+  margin-top: 3rem;
+  font-size: 1.8rem;
+  text-align: center;
+  font-weight: 700;
+  color: white;
+}
+
+.reco-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+
+/* Recommendation product card */
+.product-card {
+  background: white;
+  color: black;
+  border-radius: 10px;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255, 77, 77, 0.4);
+  border-color: #ff4d4d;
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.product-card p {
+  margin: 0.2rem 0;
+}
+
+.product-card .product-price {
+  color: #ff4d4d;
+  font-weight: bold;
+  margin-top: 0.4rem;
+}
